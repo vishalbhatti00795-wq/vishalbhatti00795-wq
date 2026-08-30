@@ -122,7 +122,6 @@ Become a Data Scientist / AI Engineer and solve real-world problems using Artifi
 - AI CCTV Monitoring System
 - Monocular Visual Odometry
 - Computer Vision Projects
-- OpenCV Applications
 - AI Personal Assistant
 
 ---
@@ -132,7 +131,6 @@ Become a Data Scientist / AI Engineer and solve real-world problems using Artifi
 - Data Analysis using Pandas
 - NumPy Projects
 - Matplotlib Visualizations
-- Automation Scripts
 - API Integration Projects
 
 ---
@@ -149,7 +147,7 @@ Become a Data Scientist / AI Engineer and solve real-world problems using Artifi
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="vishalbhatti229@gmail.com">
+<a href="vishalbhatti00795@gmail.com">
 <img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail"/>
 </a>
 
